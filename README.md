@@ -29,6 +29,7 @@ The variance is
 We have shown that
 
 (d) The log-likelihood is
+
 ———
 Xujun Coding  
 Email: xujuncoding@gmail.com
